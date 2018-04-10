@@ -72,6 +72,9 @@
 * [ ] Right click - Show all common options
 * [ ] Averaging filter through slices 
 
+### Viewer Tools
+Measurement Tools: Line, Circle, Angle
+
 ### 3D Views
 * [ ] Direct volume rendering of 3D Volumes
 
