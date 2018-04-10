@@ -27,6 +27,7 @@
 * [ ] Save: Save ROI, Load ROI
 * [ ] Save/Load: Should be data saved in database associated with user account
 * [ ] Import files/folder button
+* [ ] Listener - Watch for files in a folder, load new files as they are added to folder
 
 ### Nav
 * [ ] Tooltip for Nav items
