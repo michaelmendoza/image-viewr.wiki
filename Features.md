@@ -60,7 +60,7 @@
 * [ ] View: Interpolation of slices, ROI volume
 * [ ] View: Add light map view
 * [ ] Rotate images in 3D mode - Trilinear Interpolation - Show data in Arbitrary Place
-
+* [ ] Activate code for simultaneous multi-plane view
 
 ### 3D Views
 * [ ] Direct volume rendering of 3D Volumes
