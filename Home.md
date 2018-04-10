@@ -17,7 +17,7 @@ ROI Tools:
 
 Segmentation:
 * AI assisted segmentation using deep learning techniques
-* Ability to edit/modify created segmentations
+* Ability to edit/modify/stratify created segmentations
 * Can import/export segmented images
 * Interpolation of segmentations between slices
 
