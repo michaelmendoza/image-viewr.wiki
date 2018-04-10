@@ -16,6 +16,7 @@ ROI Tools:
 
 Post-Processing supports: (Work in Process)
 * Time series analysis for the generation of T2 maps
+    * Useful for DESS, Spin Echo sequences
 * Multiple-Acquistion SSFP Anwyslis
 * Fat Suppression Algorithms
 
