@@ -42,10 +42,12 @@
 
 ### Layers 
 * [ ] Layers: Name Layers
+* [ ] Slides also have a data input
 
 ### Constrast
 * [ ] Auto-window levels button: keyboard shortcut
 * [ ] Synced Contrast when Image files are side by side
+* [ ] Using thresholding - Have an option to set pixels to black or transparent
 
 ### Histogram
 * [ ] Histogram with log-scale/linear selection
