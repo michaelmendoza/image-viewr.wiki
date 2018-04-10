@@ -2,7 +2,6 @@
 # Features to be Implemented
 * [Viewer Features](#viewer)
 * [ROI Features](#roi)
-* [Layers Features](#layers)
 * [Segmentation Features](#segmentation)
 * [Post-Processing Features](#post-processing)
 * [Custom Processing Features](#custom)
@@ -26,6 +25,9 @@
 * [ ] File Browser: Show Name under Image (Default is filename, but you can edit it)
 * [ ] Save: Save ROI, Load ROI
 * [ ] Save/Load: Should be data saved in database associated with user account
+
+### Layers 
+* [ ] Layers: Name Layers
 
 ### Constrast
 * [ ] Auto-window levels button: keyboard shortcut
@@ -63,9 +65,6 @@
 * [ ] ROI: Select layer for ROI to use, don’t just use the active layer
 * [ ] ROI: Volume ROI
 * [ ] ROI: Show statistical information and histograms of ROI
-
-## Layers 
-* [ ] Layers: Name Layers
 
 ## Segmentation Features
 * [ ] Interpolation of segmentations between slices
