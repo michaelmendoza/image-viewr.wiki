@@ -91,7 +91,8 @@
 ## Segmentation Features
 * [ ] Interpolation of segmentations between slices
 * [ ] Copy segmentation - For side by side
-* [ ] Save segmentations
+* [ ] Save segmentations - As tiff file
+* [ ] Machine learning segmentation
 
 ## Post-Processing Features
 * [ ] Linear Map -> Removed points that are below some threshold
