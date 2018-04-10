@@ -41,6 +41,7 @@
 * [ ] Histogram: Ignore value below a threshold
 
 ### View Rendering
+* [ ] Header View: Ability to toggle between seeing only image, and seeing the header information i.e. pixel values, TE, TR, etc
 * [ ] View: Slide by Slide - Multiple Image
 * [ ] Interpolation for different planes
 * [ ] Co-register across multiple images 
@@ -51,6 +52,7 @@
 * [ ] View: Interpolation of slices, ROI volume
 * [ ] View: Add light map view
 * [ ] Rotate images in 3D mode - Trilinear Interpolation - Show data in Arbitrary Place
+
 
 ### 3D Views
 * [ ] Direct volume rendering of 3D Volumes
