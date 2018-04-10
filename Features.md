@@ -103,6 +103,8 @@ Measurement Tools: Line, Circle, Angle
 * [ ] Machine learning segmentation
 * [ ] Add/Erase segmentation pixels
 * [ ] ROI shape to pixels map
+* [ ] Add the ability to output a TIFF for segmentations
+* [ ] Ability to read in TIFF of segmentation (Supporting black-white color map)
 
 ## Post-Processing Features
 * [ ] Linear Map -> Removed points that are below some threshold
