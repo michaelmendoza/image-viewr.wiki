@@ -19,6 +19,7 @@ Segmentation:
 * AI assisted segmentation using deep learning techniques
 * Ability to edit/modify created segmentations
 * Can import/export segmented images
+* Interpolation of segmentations between slices
 
 Post-Processing supports: (Work in Process)
 * Time series analysis for the generation of T2 maps
