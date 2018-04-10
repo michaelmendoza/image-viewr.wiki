@@ -31,6 +31,11 @@
 * [ ] Ability to organize data by patients
 * [ ] Table/List view of patient/data
 
+### DICOM
+* [ ] Ability to change and save the dicom headers
+* [ ] DICOM data remover 
+* [ ] Using file infromation tab -> edit dicom information, then can save/copy dicom header
+
 ### Nav
 * [ ] Tooltip for Nav items
 * [ ] Ability for nav items to show icons or icon/name
