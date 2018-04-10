@@ -64,11 +64,11 @@
 * [ ] Zoom Box: Zoom map - When greatly zoom into an image have a map that shows you where you are zoomed
 * [ ] Zoom: Create a zoom box for zooming
 * [ ] Visualization for multiple things based on DiCOM data
-* [ ] View: Interpolation of slices, ROI volume
 * [ ] View: Add light map view
 * [ ] Rotate images in 3D mode - Trilinear Interpolation - Show data in Arbitrary Place
 * [ ] Activate code for simultaneous multi-plane view
 * [ ] Image registration
+* [ ] Color map scale bar
 
 ### 3D Views
 * [ ] Direct volume rendering of 3D Volumes
