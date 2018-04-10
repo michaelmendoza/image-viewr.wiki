@@ -77,6 +77,7 @@
 * [ ] ROI: Bezier curves
 * [ ] ROI For curves, dropdown to show point list and ability to manual change points
 * [ ] ROI: Repulsor/Eraser tool for updating ROIs
+* [ ] ROI: Grid view for segmented pixels
 * [ ] ROI: Text box for ROI parameters that you can edit inline
 * [ ] ROI: Click line to split line and add point for custom ROI
 * [ ] ROI: Hover on ROI and highlight ROI information in list
