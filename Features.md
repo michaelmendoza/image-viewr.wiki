@@ -89,6 +89,7 @@
 * [ ] ROI: Select layer for ROI to use, don’t just use the active layer
 * [ ] ROI: Volume ROI
 * [ ] ROI: Show statistical information and histograms of ROI
+* [ ] ROI: Draw line through Segmentations to divide up ROIs
 
 ## Segmentation Features
 * [ ] Interpolation of segmentations between slices
