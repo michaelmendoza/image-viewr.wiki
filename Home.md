@@ -14,6 +14,10 @@ ROI Tools:
 * Can calculate a variety of quantities including mean, standard deviation, area, number of pixels, etc
 * Supports thresholding
 
+Image Reconstruction
+* Support reading Siemens RAW MRI data
+* Basic image reconstruction from RAW data
+
 Post-Processing supports: (Work in Process)
 * Time series analysis for the generation of T2 maps
     * Useful for DESS, Spin Echo sequences
