@@ -27,6 +27,9 @@
 * [ ] Save: Save ROI, Load ROI
 * [ ] Save/Load: Should be data saved in database associated with user account
 
+### Nav
+* [ ] Tooltip for Nav items
+
 ### Layers 
 * [ ] Layers: Name Layers
 
