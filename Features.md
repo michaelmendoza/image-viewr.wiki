@@ -1,53 +1,87 @@
 
+# Features to be Implemented
+* [Viewer Features](#viewer)
+* [ROI Features](#roi)
+* [Layers Features](#layers)
+* [Segmentation Features](#segmentation)
+* [Post-Processing Features](#post-processing)
+* [Custom Processing Features](#custom)
+* [Testing](#testing)
+* [Misc](#misc)
 
-* [ ] Histogram with log-scale/linear selection
-* [ ] Color code for histogram regions
-* [ ] Transfer Function specification
-* [ ] Direct volume rendering of 3D Volumes
+## Viewer Features
 
-* [ ] Interpolation of segmentations between slices
-* [ ] Auto-window levels button: 0 shortcut in horo
-* [ ] Copy segmentation - For side by side
-* [ ] Save segmentations
+### File Management
 * [ ] File viewer - Read file - Description
-* [ ] Map -> Removed points that are below some threshold
-* [ ] Interpolation for different planes
 * [ ] Read in Mat Files
-* [ ] Synced Contrast when Image files are side by side
-* [ ] Array Data Type - Allow manpiulation of indices to access
-* [ ] Co-register across multiple images 
-[*  ]  Ability to rotate image data
-* [ ] Histogram: Ignore value below a threshold
 * [ ] Load RAW Data: GE/Siemens in python
-* [ ] ROI: Text box for ROI parameters that you can edit inline
-* [ ] ROI: Click line to split line and add point for custom ROI
-* [ ] ROI: Hover on ROI and highlight ROI information in list
-* [ ] View: Slide by Slide - Multiple Image
-* [ ] ROI: Bezier curves
-* [ ] Zoom Box: Zoom map - When greatly zoom into an image have a map that shows you where you are zoomed
 * [ ] File Browser: Improvements
 * [ ] File Browser: Hover on file and show filename/etc.
 * [ ] File Browser: Delete File
 * [ ] File Browser: Add a file button
-* [ ] Test Data Set - Add a way to access easily for debugging
-* [ ] Zoom: Create a zoom box for zooming
-* [ ] Screenshot Option: And a place to hold screenshots
-* [ ] View: Add light map view
-* [ ] Rotate images in 3D mode - Trilinear Interpolation - Show data in Arbitrary Place
-* [ ] Layers: Name Layers
-* [ ] ROI: Select layer for ROI to use, don’t just use the active layer
+* [ ] Ability to read compressed DICOMs
+* [ ] Add File Load Indicator - Progress Bar
 * [ ] Save DICOM data
 * [ ] File Browser: Batch Processing: Handle an array of DICOM data for data processing
-* [ ] ROI: Create a way to add to ROI on top other ROIs
-* [ ] ROI: (Circle ROI)Visually distinguish between hover on handle or on ROI
-* [ ] ROI: (Custom ROI) Visually distinguish between hover on point, line or on ROI
 * [ ] File Browser: Show Name under Image (Default is filename, but you can edit it)
 * [ ] Save: Save ROI, Load ROI
 * [ ] Save/Load: Should be data saved in database associated with user account
-* [ ] ROI: Show statistical information and histograms of ROI
-* [ ] Open-Source - Control - Licenses?
-* [ ] View: Interpolation of slices, ROI volume
-* [ ] ROI: Volume ROI
-* [ ] Add File Load Indicator - Progress Bar
-* [ ] Ability to read compressed DICOMs
+
+### Constrast
+* [ ] Auto-window levels button: keyboard shortcut
+* [ ] Synced Contrast when Image files are side by side
+
+### Histogram
+* [ ] Histogram with log-scale/linear selection
+* [ ] Color code for histogram regions
+* [ ] Transfer Function specification
+* [ ] Histogram: Ignore value below a threshold
+
+### View Rendering
+* [ ] View: Slide by Slide - Multiple Image
+* [ ] Interpolation for different planes
+* [ ] Co-register across multiple images 
+* [ ] Ability to rotate image data
+* [ ] Zoom Box: Zoom map - When greatly zoom into an image have a map that shows you where you are zoomed
+* [ ] Zoom: Create a zoom box for zooming
 * [ ] Visualization for multiple things based on DiCOM data
+* [ ] View: Interpolation of slices, ROI volume
+* [ ] View: Add light map view
+* [ ] Rotate images in 3D mode - Trilinear Interpolation - Show data in Arbitrary Place
+
+### 3D Views
+* [ ] Direct volume rendering of 3D Volumes
+
+## ROI Features
+* [ ] ROI: Bezier curves
+* [ ] ROI: Text box for ROI parameters that you can edit inline
+* [ ] ROI: Click line to split line and add point for custom ROI
+* [ ] ROI: Hover on ROI and highlight ROI information in list
+* [ ] ROI: Create a way to add to ROI on top other ROIs
+* [ ] ROI: (Circle ROI)Visually distinguish between hover on handle or on ROI
+* [ ] ROI: (Custom ROI) Visually distinguish between hover on point, line or on ROI
+* [ ] ROI: Select layer for ROI to use, don’t just use the active layer
+* [ ] ROI: Volume ROI
+* [ ] ROI: Show statistical information and histograms of ROI
+
+## Layers 
+* [ ] Layers: Name Layers
+
+## Segmentation Features
+* [ ] Interpolation of segmentations between slices
+* [ ] Copy segmentation - For side by side
+* [ ] Save segmentations
+
+## Post-Processing Features
+* [ ] Linear Map -> Removed points that are below some threshold
+
+## Custom Processing Features
+* [ ] Array Data Type - Allow manipulation of indices to access
+
+## Testing
+* [ ] Test Data Set - Add a way to access easily for debugging
+
+## Misc
+* [ ] Open-Source - Control - Licenses?
+* [ ] Screenshot Option: And a place to hold screenshots
+
