@@ -12,6 +12,7 @@
 
 ### File Management
 * [ ] File viewer - Read file - Description
+* [ ] File Browser: Show sequence description and number of file
 * [ ] Read in Mat Files
 * [ ] Load RAW Data: GE/Siemens in python
 * [ ] File Browser: Improvements
