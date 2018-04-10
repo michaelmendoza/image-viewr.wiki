@@ -58,7 +58,7 @@
 ### View Rendering
 * [ ] Header View: Ability to toggle between seeing only image, and seeing the header information i.e. pixel values, TE, TR, etc
 * [ ] View: Slide by Slide - Multiple Image
-* [ ] Interpolation for different planes
+* [ ] Interpolation for different planes - trilinear?
 * [ ] Co-register across multiple images 
 * [ ] Ability to rotate image data
 * [ ] Zoom Box: Zoom map - When greatly zoom into an image have a map that shows you where you are zoomed
