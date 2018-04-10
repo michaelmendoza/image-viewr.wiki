@@ -26,6 +26,7 @@
 * [ ] File Browser: Show Name under Image (Default is filename, but you can edit it)
 * [ ] Save: Save ROI, Load ROI
 * [ ] Save/Load: Should be data saved in database associated with user account
+* [ ] Import files/folder button
 
 ### Nav
 * [ ] Tooltip for Nav items
