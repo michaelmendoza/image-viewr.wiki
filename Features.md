@@ -69,6 +69,8 @@
 * [ ] Activate code for simultaneous multi-plane view
 * [ ] Image registration
 * [ ] Color map scale bar
+* [ ] Right click - Show all common options
+* [ ] Averaging filter through slices 
 
 ### 3D Views
 * [ ] Direct volume rendering of 3D Volumes
