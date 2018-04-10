@@ -24,7 +24,7 @@ Custom Processing Tool: (Work in process)
 * Support the use of python code for image analysis 
 * Based on a computation graph
 * Visual method for generating new code for image analysis 
-* Faster prototyping of MRI algorithms
+* Faster prototyping of post processing MRI algorithms
 
 Future Features:
 * Online data for training of machine learning algorithms for segmentation and image analysis
