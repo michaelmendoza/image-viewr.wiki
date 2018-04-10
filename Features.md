@@ -43,6 +43,7 @@
 ### Layers 
 * [ ] Layers: Name Layers
 * [ ] Slides also have a data input
+* [ ] Ability to change layer order
 
 ### Constrast
 * [ ] Auto-window levels button: keyboard shortcut
