@@ -15,6 +15,11 @@ ROI Tools:
 * Can calculate a variety of quantities including mean, standard deviation, area, number of pixels, etc
 * Supports thresholding
 
+Segmentation:
+* AI assisted segmentation using deep learning techniques
+* Ability to edit/modify created segmentations
+* Can import/export segmented images
+
 Post-Processing supports: (Work in Process)
 * Time series analysis for the generation of T2 maps
     * Useful for DESS, Spin Echo sequences
