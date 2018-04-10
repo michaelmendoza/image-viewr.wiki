@@ -1,12 +1,39 @@
 
 # Features to be Implemented
-* [Viewer Features](#viewer)
 * [ROI Features](#roi)
 * [Segmentation Features](#segmentation)
+* [Viewer Features](#viewer)
 * [Post-Processing Features](#post-processing)
 * [Custom Processing Features](#custom)
 * [Testing](#testing)
 * [Misc](#misc)
+
+## ROI Features
+* [ ] ROI: Bezier curves
+* [ ] ROI For curves, dropdown to show point list and ability to manual change points
+* [ ] ROI: Repulsor/Eraser tool for updating ROIs
+* [ ] ROI: Grid view for segmented pixels
+* [ ] ROI: Text box for ROI parameters that you can edit inline
+* [ ] ROI: Click line to split line and add point for custom ROI
+* [ ] ROI: Hover on ROI and highlight ROI information in list
+* [ ] ROI: Create a way to add to ROI on top other ROIs
+* [ ] ROI: (Circle ROI)Visually distinguish between hover on handle or on ROI
+* [ ] ROI: (Custom ROI) Visually distinguish between hover on point, line or on ROI
+* [ ] ROI: Select layer for ROI to use, don’t just use the active layer
+* [ ] ROI: Volume ROI
+* [ ] ROI: Show statistical information and histograms of ROI
+* [ ] ROI: Draw line through Segmentations to divide up ROIs
+* [ ] Divide up segmentation into layers along an axis
+
+## Segmentation Features
+* [ ] Interpolation of segmentations between slices
+* [ ] Copy segmentation - For side by side
+* [ ] Save segmentations - As tiff file
+* [ ] Machine learning segmentation
+* [ ] Add/Erase segmentation pixels
+* [ ] ROI shape to pixels map
+* [ ] Add the ability to output a TIFF for segmentations
+* [ ] Ability to read in TIFF of segmentation (Supporting black-white color map)
 
 ## Viewer Features
 
@@ -78,33 +105,6 @@ Measurement Tools: Line, Circle, Angle
 
 ### 3D Views
 * [ ] Direct volume rendering of 3D Volumes
-
-## ROI Features
-* [ ] ROI: Bezier curves
-* [ ] ROI For curves, dropdown to show point list and ability to manual change points
-* [ ] ROI: Repulsor/Eraser tool for updating ROIs
-* [ ] ROI: Grid view for segmented pixels
-* [ ] ROI: Text box for ROI parameters that you can edit inline
-* [ ] ROI: Click line to split line and add point for custom ROI
-* [ ] ROI: Hover on ROI and highlight ROI information in list
-* [ ] ROI: Create a way to add to ROI on top other ROIs
-* [ ] ROI: (Circle ROI)Visually distinguish between hover on handle or on ROI
-* [ ] ROI: (Custom ROI) Visually distinguish between hover on point, line or on ROI
-* [ ] ROI: Select layer for ROI to use, don’t just use the active layer
-* [ ] ROI: Volume ROI
-* [ ] ROI: Show statistical information and histograms of ROI
-* [ ] ROI: Draw line through Segmentations to divide up ROIs
-* [ ] Divide up segmentation into layers along an axis
-
-## Segmentation Features
-* [ ] Interpolation of segmentations between slices
-* [ ] Copy segmentation - For side by side
-* [ ] Save segmentations - As tiff file
-* [ ] Machine learning segmentation
-* [ ] Add/Erase segmentation pixels
-* [ ] ROI shape to pixels map
-* [ ] Add the ability to output a TIFF for segmentations
-* [ ] Ability to read in TIFF of segmentation (Supporting black-white color map)
 
 ## Post-Processing Features
 * [ ] Linear Map -> Removed points that are below some threshold
