@@ -14,10 +14,6 @@ ROI Tools:
 * Can calculate a variety of quantities including mean, standard deviation, area, number of pixels, etc
 * Supports thresholding
 
-Image Reconstruction
-* Support reading Siemens RAW MRI data
-* Basic image reconstruction from RAW data
-
 Post-Processing supports: (Work in Process)
 * Time series analysis for the generation of T2 maps
     * Useful for DESS, Spin Echo sequences
@@ -34,3 +30,6 @@ Future Features:
 * Online data for training of machine learning algorithms for segmentation and image analysis
 * Cloud-based storage for image data and the results of image analysis for easy sharing of analysis results with collaborators across the globe 
 * Visualization for multiple things based on DiCOM data
+* Image Reconstruction
+  * Support reading Siemens RAW MRI data
+  * Basic image reconstruction from RAW data
