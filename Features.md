@@ -93,6 +93,8 @@
 * [ ] Copy segmentation - For side by side
 * [ ] Save segmentations - As tiff file
 * [ ] Machine learning segmentation
+* [ ] Add/Erase segmentation pixels
+* [ ] ROI shape to pixels map
 
 ## Post-Processing Features
 * [ ] Linear Map -> Removed points that are below some threshold
