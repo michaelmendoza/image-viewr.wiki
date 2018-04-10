@@ -28,9 +28,12 @@
 * [ ] Save/Load: Should be data saved in database associated with user account
 * [ ] Import files/folder button
 * [ ] Listener - Watch for files in a folder, load new files as they are added to folder
+* [ ] Ability to organize data by patients
+* [ ] Table/List view of patient/data
 
 ### Nav
 * [ ] Tooltip for Nav items
+* [ ] Ability for nav items to show icons or icon/name
 
 ### Layers 
 * [ ] Layers: Name Layers
