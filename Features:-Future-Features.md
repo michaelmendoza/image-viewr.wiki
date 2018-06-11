@@ -1,15 +1,9 @@
 
 # Features to be Implemented
-* [ROI Features](#segmentation)
-* [Viewer Features](#Viewer Features)
-* [Post-Processing Features](#post-processing)
-* [Custom Processing Features](#custom)
-* [Testing](#testing)
-* [Misc](#misc)
 
 ## Segmentation Features
 Version 0.1:
-Main Features
+Major Features
 * [ ] Segmentation based on multiple resolutions i.e. native, 2x, 4x, etc
 * [ ] Show segmentation pixels based on resolution i.e. Grid view
 * [ ] Update segmentation by individuals pixels
@@ -18,7 +12,7 @@ Main Features
 * [ ] Interpolation of segmentations between slices
 * [ ] Machine learning segmentation
 
-Updates to Features:
+Minor Features:
 * [ ] Copy segmentation - For side by side
 * [ ] Save segmentations - As tiff file
 * [ ] Add the ability to output a TIFF for segmentations
@@ -44,52 +38,65 @@ Version: 0.2 +
 ## Viewer Features
 
 ### File Management
+Version 0.1:
+Major Features:
+* [ ] Load RAW Data: Siemens in python
+* [ ] Load RAW Data: GE in python
+* [ ] Read in Mat Files
+* [ ] Save DICOM data
+* [ ] ROI: Save ROI data
+* [ ] ROI: Load ROI data
+* [ ] Ability to read compressed DICOMs
+* [ ] Table/List view of patient/data
+
+Minor Features:
 * [ ] File viewer - Read file - Description
 * [ ] File Browser: Show sequence description and number of file
-* [ ] Read in Mat Files
-* [ ] Load RAW Data: GE/Siemens in python
-* [ ] File Browser: Improvements
 * [ ] File Browser: Hover on file and show filename/etc.
 * [ ] File Browser: Delete File
 * [ ] File Browser: Add a file button
-* [ ] Ability to read compressed DICOMs
 * [ ] Add File Load Indicator - Progress Bar
-* [ ] Save DICOM data
 * [ ] File Browser: Batch Processing: Handle an array of DICOM data for data processing
 * [ ] File Browser: Show Name under Image (Default is filename, but you can edit it)
-* [ ] Save: Save ROI, Load ROI
-* [ ] Save/Load: Should be data saved in database associated with user account
 * [ ] Import files/folder button
-* [ ] Listener - Watch for files in a folder, load new files as they are added to folder
 * [ ] Ability to organize data by patients
-* [ ] Table/List view of patient/data
+
+Version 0.2+
+* [ ] Save/Load: Should be data saved in database associated with user account
+* [ ] Listener - Watch for files in a folder, load new files as they are added to folder
 
 ### DICOM
+Version 0.1
 * [ ] Ability to change and save the dicom headers
 * [ ] DICOM data remover 
-* [ ] Using file infromation tab -> edit dicom information, then can save/copy dicom header
+* [ ] Using file information tab -> edit dicom information, then can save/copy dicom header
 
 ### Nav
+Version 0.1
 * [ ] Tooltip for Nav items
 * [ ] Ability for nav items to show icons or icon/name
 
 ### Layers 
+Version 0.1
 * [ ] Layers: Name Layers
 * [ ] Slides also have a data input
 * [ ] Ability to change layer order
 
 ### Constrast
+Version 0.1
 * [ ] Auto-window levels button: keyboard shortcut
 * [ ] Synced Contrast when Image files are side by side
 * [ ] Using thresholding - Have an option to set pixels to black or transparent
 
 ### Histogram
+Version 0.1
 * [ ] Histogram with log-scale/linear selection
 * [ ] Color code for histogram regions
 * [ ] Transfer Function specification
 * [ ] Histogram: Ignore value below a threshold
 
 ### View Rendering
+Version 0.1
 * [ ] Header View: Ability to toggle between seeing only image, and seeing the header information i.e. pixel values, TE, TR, etc
 * [ ] View: Slide by Slide - Multiple Image
 * [ ] Interpolation for different planes - trilinear?
@@ -98,7 +105,6 @@ Version: 0.2 +
 * [ ] Zoom Box: Zoom map - When greatly zoom into an image have a map that shows you where you are zoomed
 * [ ] Zoom: Create a zoom box for zooming
 * [ ] Visualization for multiple things based on DiCOM data
-* [ ] View: Add light map view
 * [ ] Rotate images in 3D mode - Trilinear Interpolation - Show data in Arbitrary Place
 * [ ] Activate code for simultaneous multi-plane view
 * [ ] Image registration
@@ -106,22 +112,33 @@ Version: 0.2 +
 * [ ] Right click - Show all common options
 * [ ] Averaging filter through slices 
 
+Version 0.2:
+* [ ] View: Add light map view
+
 ### Viewer Tools
+Version 0.1
 Measurement Tools: Line, Circle, Angle
 
 ### 3D Views
+Version 0.1
 * [ ] Direct volume rendering of 3D Volumes
 
 ## Post-Processing Features
+Version 0.1
 * [ ] Linear Map -> Removed points that are below some threshold
 
 ## Custom Processing Features
+Version 0.1
 * [ ] Array Data Type - Allow manipulation of indices to access
 
 ## Testing
+Version 0.1
 * [ ] Test Data Set - Add a way to access easily for debugging
 
 ## Misc
+Version 0.1
 * [ ] Open-Source - Control - Licenses?
 * [ ] Screenshot Option: And a place to hold screenshots
+
+Version 0.2 +
 * [ ] Version Control - Undo/Redo feature
