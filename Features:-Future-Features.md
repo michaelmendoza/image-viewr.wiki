@@ -133,6 +133,12 @@ Version 0.1
 * [ ] SSFP Band Removal - Elliptical Signal Model, Sum of Squares, etc
 * [ ] Parallel Imaging
 * [ ] Linear Map -> Removed points that are below some threshold
+* [ ] qDESS - T2 Maps from 2 or 4 echos, T1, ADC Maps
+* [ ] Non-cartesian reconstruction - spiral, (implement beatty paper on gridding), nufft
+* [ ] partial-k space reconstruction, homodyne reconstruction, POCS
+* [ ] ifft, fft
+* [ ] High/Low pass filters
+* [ ] Show complex data - Mag/Ang
 
 Version 0.2 + 
 * [ ] Compressed Sensing
