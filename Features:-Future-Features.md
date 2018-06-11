@@ -1,14 +1,13 @@
 
 # Features to be Implemented
-* [ROI Features](#roi)
-* [Segmentation Features](#segmentation)
+* [ROI Features](#segmentation/roi)
 * [Viewer Features](#viewer)
 * [Post-Processing Features](#post-processing)
 * [Custom Processing Features](#custom)
 * [Testing](#testing)
 * [Misc](#misc)
 
-## ROI Features
+## Segmentation/ROI Features
 Version 0.1:
 Main Features
 * [ ] Segmentation based on multiple resolutions i.e. native, 2x, 4x, etc
@@ -16,8 +15,14 @@ Main Features
 * [ ] Update segmentation by individuals pixels
 * [ ] Bezier Curves
 * [ ] Laso Tool
+* [ ] Interpolation of segmentations between slices
+* [ ] Machine learning segmentation
 
 Updates to Features:
+* [ ] Copy segmentation - For side by side
+* [ ] Save segmentations - As tiff file
+* [ ] Add the ability to output a TIFF for segmentations
+* [ ] Ability to read in TIFF of segmentation (Supporting black-white color map)
 * [ ] ROI: Click line to split line and add point for custom ROI
 * [ ] ROI: Text box for ROI parameters that you can edit inline
 * [ ] ROI: Hover on ROI and highlight ROI information in list
@@ -35,18 +40,6 @@ Version: 0.2 +
 * [ ] 3D ROI: Volume ROI
 * [ ] 3D ROI: Surface ROI
 * [ ] ROI: Repulsor/Eraser tool for updating ROIs
-
-## Segmentation Features
-Version 0.1:
-Main Features:
-* [ ] Interpolation of segmentations between slices
-* [ ] Machine learning segmentation
-
-Minor Features:
-* [ ] Copy segmentation - For side by side
-* [ ] Save segmentations - As tiff file
-* [ ] Add the ability to output a TIFF for segmentations
-* [ ] Ability to read in TIFF of segmentation (Supporting black-white color map)
 
 ## Viewer Features
 
