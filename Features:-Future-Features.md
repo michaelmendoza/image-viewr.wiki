@@ -47,7 +47,6 @@ Major Features:
 * [ ] ROI: Save ROI data
 * [ ] ROI: Load ROI data
 * [ ] Ability to read compressed DICOMs
-* [ ] Table/List view of patient/data
 
 Minor Features:
 * [ ] File viewer - Read file - Description
@@ -59,9 +58,11 @@ Minor Features:
 * [ ] File Browser: Batch Processing: Handle an array of DICOM data for data processing
 * [ ] File Browser: Show Name under Image (Default is filename, but you can edit it)
 * [ ] Import files/folder button
-* [ ] Ability to organize data by patients
 
 Version 0.2+
+* [ ] Table/List view of patient/data
+
+* [ ] Ability to organize data by patients
 * [ ] Save/Load: Should be data saved in database associated with user account
 * [ ] Listener - Watch for files in a folder, load new files as they are added to folder
 
@@ -125,11 +126,12 @@ Version 0.1
 
 ## Post-Processing Features
 Version 0.1
+* [ ] SSFP Band Removal - Elliptical Signal Model, Sum of Squares, etc
+* [ ] Parallel Imaging
 * [ ] Linear Map -> Removed points that are below some threshold
 
-## Custom Processing Features
-Version 0.1
-* [ ] Array Data Type - Allow manipulation of indices to access
+Version 0.2 + 
+* [ ] Compressed Sensing
 
 ## Testing
 Version 0.1
