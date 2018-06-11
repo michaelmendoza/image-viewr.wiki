@@ -15,9 +15,10 @@ Major Features
 
 Minor Features:
 * [ ] Copy segmentation - For side by side
-* [ ] Save segmentations - As tiff file
-* [ ] Add the ability to output a TIFF for segmentations
-* [ ] Ability to read in TIFF of segmentation (Supporting black-white color map)
+* [ ] Save segmentations - As mask in tiff file
+* [ ] Load segmentations - Ability to read in TIFF of segmentation (Supporting a black-white color mask)
+* [ ] Save segmentation - Saves lists of points to generate ROI
+* [ ] Load segmentation from save file
 * [ ] ROI: Text box for ROI parameters that you can edit inline
 * [ ] ROI: Hover on ROI and highlight ROI information in list
 * [ ] ROI: Create a way to add to ROI on top other ROIs
