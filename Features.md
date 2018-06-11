@@ -9,7 +9,10 @@
 * [Misc](#misc)
 
 ## ROI Features
+* [ ] ROI: Voxel size - for ROI, Color voxels based on resolution
+* [ ] ROI: Individuals Pixels
 * [ ] ROI: Bezier curves
+* [ ] ROI: Laso
 * [ ] ROI For curves, dropdown to show point list and ability to manual change points
 * [ ] ROI: Repulsor/Eraser tool for updating ROIs
 * [ ] ROI: Grid view for segmented pixels
@@ -24,6 +27,7 @@
 * [ ] ROI: Show statistical information and histograms of ROI
 * [ ] ROI: Draw line through Segmentations to divide up ROIs
 * [ ] Divide up segmentation into layers along an axis
+* [ ] 3D ROI: Surface, and 3D Volumes
 
 ## Segmentation Features
 * [ ] Interpolation of segmentations between slices
