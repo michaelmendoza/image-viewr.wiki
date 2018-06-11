@@ -1,6 +1,6 @@
 
 # Features to be Implemented
-* [ROI Features](#Segmentation Features)
+* [ROI Features](#segmentation features)
 * [Viewer Features](#Viewer Features)
 * [Post-Processing Features](#post-processing)
 * [Custom Processing Features](#custom)
