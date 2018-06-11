@@ -21,8 +21,7 @@ Segmentation:
 
 Post-Processing supports: (Work in Process)
 * Time series analysis for the generation of T2 maps
-    * Useful for DESS, Spin Echo sequences
-* Multiple-Acquistion SSFP Anwyslis
+* Multiple-Acquistion SSFP Anayslis
 * Fat Suppression Algorithms
 
 Custom Processing Tool: (Work in process)
