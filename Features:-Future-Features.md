@@ -1,13 +1,13 @@
 
 # Features to be Implemented
-* [ROI Features](#Segmentation/ROI Features)
+* [ROI Features](#Segmentation Features)
 * [Viewer Features](#Viewer Features)
 * [Post-Processing Features](#post-processing)
 * [Custom Processing Features](#custom)
 * [Testing](#testing)
 * [Misc](#misc)
 
-## Segmentation/ROI Features
+## Segmentation Features
 Version 0.1:
 Main Features
 * [ ] Segmentation based on multiple resolutions i.e. native, 2x, 4x, etc
