@@ -1,5 +1,3 @@
-Welcome to the image-viewr wiki!
-
 The image-viewr is an open-source analysis platform for medical imaging. This platform consists of a comprehensive library tools for the analysis of musculoskeletal (MSK) imaging. This project is a web-based platform that doesn't require any software installation other than having access to a web browser like Chrome. This platform is designed to be simple and friendly for research groups to use and collaborate on image analysis projects in MRI. 
 
 The main components of this platform are a 2D and 3D image viewer for medical images (DICOM, png, jpeg), a set of tools for image segmentation, a set of tools for generating regions of interest (ROI) on an image for data analysis, and suite of post-processing algorithms for combining multiple MRI images for data analysis. In addition, the platform supports the development of custom post-processing modules using a software tool similar to LabView for generating new post-processing algorithms.
