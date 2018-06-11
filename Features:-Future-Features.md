@@ -61,7 +61,6 @@ Minor Features:
 
 Version 0.2+
 * [ ] Table/List view of patient/data
-
 * [ ] Ability to organize data by patients
 * [ ] Save/Load: Should be data saved in database associated with user account
 * [ ] Listener - Watch for files in a folder, load new files as they are added to folder
