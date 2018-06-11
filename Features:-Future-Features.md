@@ -28,7 +28,6 @@ Minor Features:
 * [ ] ROI: Show statistical information and histograms of ROI
 
 Version: 0.2 +
-* [ ] Add/Erase ROI/segmentation pixels
 * [ ] ROI: Draw line through Segmentations to divide up ROIs
 * [ ] ROI: Divide up segmentation into layers along an axis
 * [ ] 3D ROI: Volume ROI
