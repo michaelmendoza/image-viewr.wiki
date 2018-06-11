@@ -134,6 +134,7 @@ Version 0.1
 ## Testing
 Version 0.1
 * [ ] Test Data Set - Add a way to access easily for debugging
+* [ ] Create Unit Tests
 
 ## Misc
 Version 0.1
