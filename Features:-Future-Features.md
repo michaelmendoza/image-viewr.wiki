@@ -21,7 +21,6 @@ Minor Features:
 * [ ] Load segmentation from save file
 * [ ] ROI: Text box for ROI parameters that you can edit inline
 * [ ] ROI: Hover on ROI and highlight ROI information in list
-* [ ] ROI: Create a way to add to ROI on top other ROIs
 * [ ] ROI: For curves, dropdown to show point list and ability to manual change points
 * [ ] ROI: (Circle ROI) Visually distinguish between hover on handle or on ROI
 * [ ] ROI: (Custom ROI) Visually distinguish between hover on point, line or on ROI
