@@ -30,6 +30,7 @@ Minor Features:
 Version: 0.2 +
 * [ ] ROI: Draw line through Segmentations to divide up ROIs
 * [ ] ROI: Divide up segmentation into layers along an axis
+* [ ] Create a set of standard segmentations that can be applied to other people
 * [ ] 3D ROI: Volume ROI
 * [ ] 3D ROI: Surface ROI
 * [ ] ROI: Repulsor/Eraser tool for updating ROIs
