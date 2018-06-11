@@ -2,7 +2,7 @@ Currently Implemented Features:
 
 Image-Viewer supports:
 * overlaying multiple images on top of an image
-* viewing images with a variety of selectable parameters including opacity, colormap, constrast
+* viewing images with a variety of selectable parameters including opacity, colormap, contrast
 * image contrast selection
 * creation of custom piece-wise linear ROIs
 
