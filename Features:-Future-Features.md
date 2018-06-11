@@ -11,7 +11,7 @@ Major Features
 * [ ] Laso Tool
 * [ ] Interpolation of segmentations between slices
 * [ ] Machine learning segmentation
-* [ ] ROI: Click line to split line and add point for custom ROI
+* [ ] Add a point for custom ROI by clicking line to split line and add a point
 
 Minor Features:
 * [ ] Copy segmentation - For side by side
