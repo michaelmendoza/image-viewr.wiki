@@ -9,25 +9,31 @@
 * [Misc](#misc)
 
 ## ROI Features
-* [ ] ROI: Voxel size - for ROI, Color voxels based on resolution
-* [ ] ROI: Individuals Pixels
-* [ ] ROI: Bezier curves
-* [ ] ROI: Laso
-* [ ] ROI For curves, dropdown to show point list and ability to manual change points
-* [ ] ROI: Repulsor/Eraser tool for updating ROIs
-* [ ] ROI: Grid view for segmented pixels
-* [ ] ROI: Text box for ROI parameters that you can edit inline
+Version 0.1:
+Main Features
+* [ ] ROI: Segmentation based on multiple resolutions i.e. native, 2x, 4x, etc
+* [ ] ROI: Show segmentation pixels based on resolution i.e. Grid view
+* [ ] ROI: Update segmentation by individuals pixels
+* [ ] ROI: Bezier Curves
+* [ ] ROI: Laso Tool
+
+Udpates:
 * [ ] ROI: Click line to split line and add point for custom ROI
+* [ ] ROI: Text box for ROI parameters that you can edit inline
 * [ ] ROI: Hover on ROI and highlight ROI information in list
 * [ ] ROI: Create a way to add to ROI on top other ROIs
-* [ ] ROI: (Circle ROI)Visually distinguish between hover on handle or on ROI
+
+* [ ] ROI: For curves, dropdown to show point list and ability to manual change points
+* [ ] ROI: Repulsor/Eraser tool for updating ROIs
+* [ ] ROI: (Circle ROI) Visually distinguish between hover on handle or on ROI
 * [ ] ROI: (Custom ROI) Visually distinguish between hover on point, line or on ROI
 * [ ] ROI: Select layer for ROI to use, don’t just use the active layer
-* [ ] ROI: Volume ROI
 * [ ] ROI: Show statistical information and histograms of ROI
 * [ ] ROI: Draw line through Segmentations to divide up ROIs
-* [ ] Divide up segmentation into layers along an axis
-* [ ] 3D ROI: Surface, and 3D Volumes
+* [ ] ROI: Divide up segmentation into layers along an axis
+
+* [ ] 3D ROI: Volume ROI
+* [ ] 3D ROI: Surface ROI
 
 ## Segmentation Features
 * [ ] Interpolation of segmentations between slices
