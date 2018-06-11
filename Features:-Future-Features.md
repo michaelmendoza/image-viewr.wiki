@@ -37,6 +37,10 @@ Version: 0.2 +
 
 ## Viewer Features
 
+Version 0.2 +
+CommandLine 
+Batch Processing - Either in shell script or graphically
+
 ### File Management
 Version 0.1:
 Major Features:
@@ -87,6 +91,7 @@ Version 0.1
 * [ ] Auto-window levels button: keyboard shortcut
 * [ ] Synced Contrast when Image files are side by side
 * [ ] Using thresholding - Have an option to set pixels to black or transparent
+* [ ] Windowing on top of a Histogram
 
 ### Histogram
 Version 0.1
@@ -110,6 +115,7 @@ Version 0.1
 * [ ] Color map scale bar
 * [ ] Right click - Show all common options
 * [ ] Averaging filter through slices 
+* [ ] Export Images - Have options for resolution
 
 Version 0.2:
 * [ ] View: Add light map view
