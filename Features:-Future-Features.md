@@ -97,16 +97,15 @@ Version 0.1
 
 ### View Rendering
 Version 0.1
-* [ ] Header View: Ability to toggle between seeing only image, and seeing the header information i.e. pixel values, TE, TR, etc
+* [ ] Show header information i.e. pixel values, TE, TR, etc
+* [ ] Ability to toggle between seeing only image, and seeing the header information 
 * [ ] View: Slide by Slide - Multiple Image
-* [ ] Interpolation for different planes - trilinear?
+* [ ] Trilinear Interpolation - Interpolation for a different arbitrary planes 
+* [ ] Trilinear Interpolation - Rotate images
 * [ ] Co-register across multiple images 
-* [ ] Ability to rotate image data
 * [ ] Zoom Box: Zoom map - When greatly zoom into an image have a map that shows you where you are zoomed
 * [ ] Zoom: Create a zoom box for zooming
-* [ ] Visualization for multiple things based on DiCOM data
-* [ ] Rotate images in 3D mode - Trilinear Interpolation - Show data in Arbitrary Place
-* [ ] Activate code for simultaneous multi-plane view
+* [ ] Simultaneous multi-plane view - (Reactivate code)
 * [ ] Image registration
 * [ ] Color map scale bar
 * [ ] Right click - Show all common options
