@@ -11,37 +11,40 @@
 ## ROI Features
 Version 0.1:
 Main Features
-* [ ] ROI: Segmentation based on multiple resolutions i.e. native, 2x, 4x, etc
-* [ ] ROI: Show segmentation pixels based on resolution i.e. Grid view
-* [ ] ROI: Update segmentation by individuals pixels
-* [ ] ROI: Bezier Curves
-* [ ] ROI: Laso Tool
+* [ ] Segmentation based on multiple resolutions i.e. native, 2x, 4x, etc
+* [ ] Show segmentation pixels based on resolution i.e. Grid view
+* [ ] Update segmentation by individuals pixels
+* [ ] Bezier Curves
+* [ ] Laso Tool
 
-Udpates:
+Updates to Features:
 * [ ] ROI: Click line to split line and add point for custom ROI
 * [ ] ROI: Text box for ROI parameters that you can edit inline
 * [ ] ROI: Hover on ROI and highlight ROI information in list
 * [ ] ROI: Create a way to add to ROI on top other ROIs
-
 * [ ] ROI: For curves, dropdown to show point list and ability to manual change points
-* [ ] ROI: Repulsor/Eraser tool for updating ROIs
 * [ ] ROI: (Circle ROI) Visually distinguish between hover on handle or on ROI
 * [ ] ROI: (Custom ROI) Visually distinguish between hover on point, line or on ROI
 * [ ] ROI: Select layer for ROI to use, don’t just use the active layer
 * [ ] ROI: Show statistical information and histograms of ROI
+
+Version: 0.2 +
+* [ ] Add/Erase ROI/segmentation pixels
 * [ ] ROI: Draw line through Segmentations to divide up ROIs
 * [ ] ROI: Divide up segmentation into layers along an axis
-
 * [ ] 3D ROI: Volume ROI
 * [ ] 3D ROI: Surface ROI
+* [ ] ROI: Repulsor/Eraser tool for updating ROIs
 
 ## Segmentation Features
+Version 0.1:
+Main Features:
 * [ ] Interpolation of segmentations between slices
+* [ ] Machine learning segmentation
+
+Minor Features:
 * [ ] Copy segmentation - For side by side
 * [ ] Save segmentations - As tiff file
-* [ ] Machine learning segmentation
-* [ ] Add/Erase segmentation pixels
-* [ ] ROI shape to pixels map
 * [ ] Add the ability to output a TIFF for segmentations
 * [ ] Ability to read in TIFF of segmentation (Supporting black-white color map)
 
