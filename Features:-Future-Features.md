@@ -11,13 +11,13 @@ Major Features
 * [ ] Laso Tool
 * [ ] Interpolation of segmentations between slices
 * [ ] Machine learning segmentation
+* [ ] ROI: Click line to split line and add point for custom ROI
 
 Minor Features:
 * [ ] Copy segmentation - For side by side
 * [ ] Save segmentations - As tiff file
 * [ ] Add the ability to output a TIFF for segmentations
 * [ ] Ability to read in TIFF of segmentation (Supporting black-white color map)
-* [ ] ROI: Click line to split line and add point for custom ROI
 * [ ] ROI: Text box for ROI parameters that you can edit inline
 * [ ] ROI: Hover on ROI and highlight ROI information in list
 * [ ] ROI: Create a way to add to ROI on top other ROIs
